@@ -8,6 +8,9 @@ This Projects using IC
 Description of NE555
 NE555 have three mode connection: Astable, Bistable, Monostable
 (lampirkan gambar di tinkercad disini)
+![Astable Mode on NE555]([https://github.com/user/repo/blob/main/images/my-image.png?raw=true](https://github.com/NLWgpc/LED-Chaser/blob/main/TinkerCAD/Astable%20Multivibrator%20(IC%20NE555).png))
+
+
 
 
 This LED Chaser using mode Astable
